@@ -1,6 +1,6 @@
 ---
 name: rockquant
-description: Usar o conector RockQuant (RockBuilder, RockBots, RockSense, mercado e central de ajuda). Use quando o usuário pedir para criar, conferir ou testar uma estratégia, gerar código NTSL, MQL5, Pine ou Python, rodar backtest, otimização, walk-forward ou Monte Carlo, montar portfólio, ver Flows, ver a mesa de agents do RockBots, o painel emocional do RockSense, a agenda da B3, ou tirar dúvida sobre os produtos RockQuant.
+description: Usar o conector RockQuant (RockBuilder, RockBots, RockSense, mercado e central de ajuda). Use quando o usuário pedir para criar, conferir ou testar uma estratégia, gerar código NTSL, MQL5, Pine ou Python, rodar backtest, otimização, walk-forward ou Monte Carlo, montar portfólio, ver Flows, ver a mesa de agents do RockBots, o painel emocional do RockSense, candles da B3, ou tirar dúvida sobre os produtos RockQuant.
 ---
 
 # RockQuant
@@ -46,7 +46,7 @@ Este conector não altera agents, missões nem risco e não envia ordens. Se o u
 
 ## Mercado e conta
 
-`get_market_calendar`, `get_market_news`, `get_market_brief`, `get_candles` e `get_rockindex` descrevem o que já aconteceu ou está agendado: mostre o aviso que vier junto e não tire sugestão de compra ou venda. `get_account`, `list_credit_usage`, `list_support_tickets` e `get_platform_status` respondem sobre plano, créditos, chamados e serviços no ar.
+`get_candles` e `get_rockindex` descrevem o que já aconteceu: mostre o aviso que vier junto e não tire sugestão de compra ou venda. `get_account`, `list_credit_usage`, `list_support_tickets` e `get_platform_status` respondem sobre plano, créditos, chamados e serviços no ar.
 
 ## Central de ajuda
 
