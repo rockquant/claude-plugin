@@ -1,8 +1,8 @@
 {
   "name": "rockquant",
   "displayName": "RockQuant",
-  "version": "0.1.0",
-  "description": "Conector oficial da RockQuant: estratégias, backtests e validação no RockBuilder; leitura do RockBots e do RockSense; central de ajuda.",
+  "version": "0.2.0",
+  "description": "Conector oficial da RockQuant: estratégias, código, backtests, validação e portfólios no RockBuilder; leitura do RockBots e do RockSense; mercado e central de ajuda.",
   "author": {
     "name": "RockQuant",
     "url": "https://rockquant.io"
