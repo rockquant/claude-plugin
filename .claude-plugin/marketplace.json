@@ -9,7 +9,7 @@
     {
       "name": "rockquant",
       "source": "./plugins/rockquant",
-      "description": "Conector oficial da RockQuant: estratégias, backtests e validação no RockBuilder; leitura do RockBots e do RockSense; central de ajuda."
+      "description": "Conector oficial da RockQuant: estratégias, código, backtests, validação e portfólios no RockBuilder; leitura do RockBots e do RockSense; sinais e alertas do RockFinder; mercado e central de ajuda."
     }
   ]
 }
