@@ -5,6 +5,7 @@ Plugin oficial da [RockQuant](https://rockquant.io) para o Claude Code. Conecta 
 - **RockBuilder**: estratégias, código (NTSL, MQL5, Pine, Python), backtests, otimização, walk-forward, Monte Carlo, portfólios e Flows.
 - **RockBots**: leitura da mesa de agents (contas, agents, missões, operações, risco, gestores, aprovações da IA, resultado). Somente leitura.
 - **RockSense**: painel de leitura emocional por período.
+- **RockFinder**: sinais de setup, radar de ativos, mapa do Ibovespa e os alertas da sua conta.
 - **Mercado**: candles e RockIndex.
 - **Central de ajuda**: busca e leitura de artigos.
 
